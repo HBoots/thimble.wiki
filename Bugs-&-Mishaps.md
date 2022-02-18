@@ -28,7 +28,7 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
 
 ### 18 Feb 2022
 
-### Heroku build failed after merge
+#### Heroku build failed after merge
 
 -  Merged `server_api` branch into `dev` branch. Heroku build failed.
   ```bash
