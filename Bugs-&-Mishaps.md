@@ -1,10 +1,10 @@
-# THIMBLE LOG
-
-## Notes, Bugs, Plans, Thoughts
+# Bugs & Mishaps
 
 ### 7 Feb 2022
 
--  Encountered bug during build. Solved with [recommended solution](https://stackoverflow.com/questions/70715794/typeerror-minicssextractplugin-is-not-a-constructor/70716720) from Stack Overflow.
+#### React app would not build. 
+
+- Solved with [recommended solution](https://stackoverflow.com/questions/70715794/typeerror-minicssextractplugin-is-not-a-constructor/70716720) from Stack Overflow.
 
 ```bash
 # Fix = add exact version of dependency in `package.json`.
@@ -18,7 +18,7 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
   },
 ```
 
--  Heroku requires node version in `package.json`
+#### Heroku requires node version in `package.json`
 
 ```json
 "engines":{
@@ -28,8 +28,14 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
 
 ### 18 Feb 2022
 
+### Heroku build failed after merge
+
 -  Merged `server_api` branch into `dev` branch. Heroku build failed.
--  Log error = The 'npm ci' command can only install with an existing package-lock.json ...
+  ```bash
+  # Log error
+
+  The 'npm ci' command can only install with an existing package-lock.json ...
+  ```
 -  Real error seemed to be a mismatched `package.json` and `package-lock.json`. A dev dependency was missing.
 -  Adding dev dependency to `package.json` solved problem. Heroku build successful.
 -  Future fix may be to delete and rebuild `package-lock.json`
@@ -47,4 +53,3 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
    "proxy": "http://localhost:4500"
    ```
 
-###
