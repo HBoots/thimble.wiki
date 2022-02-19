@@ -34,7 +34,7 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
 #### Heroku build failed after merge
 
 -  Merged `server_api` branch into `dev` branch. Heroku build failed.
-  ```bash
+  ```
   # Heroku build log error
 
   The 'npm ci' command can only install with an existing package-lock.json ...
