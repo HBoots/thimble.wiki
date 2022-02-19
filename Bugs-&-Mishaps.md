@@ -20,9 +20,8 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
 
 #### Heroku build failed
 
-Heroku could not find Node version.
-
-Simple fix.  Add the following to `package.json`...
+- Heroku could not find Node version.
+- Simple fix.  Add the following to `package.json`...
 
 ```json
 "engines":{
