@@ -1,5 +1,3 @@
-# The Future
-
 #### Semantic Versioning
 
 -  Decide on version numbers and keep them consistant between `package.json` files.
