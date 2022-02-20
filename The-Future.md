@@ -11,7 +11,8 @@
 -  Implement user accounts and authentication
 -  Implement database and data requests from app to server
 -  requires a proxy address in the `app/package.json`
-<br/>
+<br>
+
    ```json
    "proxy": "http://localhost:4500"
    ```
