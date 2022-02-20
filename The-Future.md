@@ -12,7 +12,6 @@
 -  Implement database and data requests from app to server
 -  requires a proxy address in the `app/package.json`
 <br/>
-
    ```json
    "proxy": "http://localhost:4500"
    ```
