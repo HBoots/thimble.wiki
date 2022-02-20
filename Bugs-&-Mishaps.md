@@ -1,5 +1,3 @@
-# Bugs & Mishaps
-
 ### 7 Feb 2022
 
 #### React app would not build. 
