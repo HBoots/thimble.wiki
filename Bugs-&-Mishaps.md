@@ -40,3 +40,5 @@ $ npm install --save-exact mini-css-extract-plugin@2.4.5
 -  Real error seemed to be a mismatched `package.json` and `package-lock.json`. A dev dependency was missing.
 -  Adding dev dependency to `package.json` solved problem. Heroku build successful.
 -  Future fix may be to delete and rebuild `package-lock.json`
+
+EDIT: Apparently deleting `package-lock.json` is bad.  For a small brand new application like this the overall effect would probably be fine since the app will probably run with the latest version of everything (except as noted above).  But a larger more complex application could easily crash if the map of dependencies and their versions is suddenly gone. The fix for this problem is probably to spend more time reviewing the conflicts.  
